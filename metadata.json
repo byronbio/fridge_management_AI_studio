@@ -1,0 +1,8 @@
+{
+  "name": "食在有料_雲端",
+  "description": "食在有料，您的智慧食材庫存管理幫手。輕鬆透過文字或語音新增、移除食材，所有更新即時儲存於您的瀏覽器。由 Gemini 驅動，提供流暢的智慧輸入體驗，讓您餐餐新鮮有料。",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
